@@ -1,6 +1,6 @@
 class hello:
     def say_hello(self):
-        return "Hello, World!"
+        return "Hello, World from test.py!"
 if __name__ == "__main__":
     h = hello()
     print(h.say_hello())
